@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # JavaMaster — AI-Powered Java Programming Tutor
 
 A full-stack educational platform for learning Java programming, powered by Claude AI.
@@ -65,3 +66,28 @@ This starts both servers:
 | Backend  | Node.js + Express                 |
 | AI       | Anthropic Claude (claude-sonnet-4-20250514) |
 | Storage  | localStorage (client-side)        |
+ 
+ <div align="center">
+ 
+ <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+ 
+ <h1>Built with AI Studio</h1>
+ 
+ <p>The fastest path from prompt to production with Gemini.</p>
+ 
+ <a href="https://aistudio.google.com/apps">Start building</a>
+ 
+ </div>
+=======
+<div align="center">
+
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+
+  <h1>Built with AI Studio</h2>
+
+  <p>The fastest path from prompt to production with Gemini.</p>
+
+  <a href="https://aistudio.google.com/apps">Start building</a>
+
+</div>
+>>>>>>> bb11097a24957beccadd4749b94ef23a39ed1183
