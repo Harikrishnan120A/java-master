@@ -1,0 +1,13 @@
+{
+  "name": "javamaster",
+  "version": "1.0.0",
+  "description": "AI-Powered Java Programming Learning Application",
+  "scripts": {
+    "dev": "concurrently \"npm run client\" \"npm run server\"",
+    "client": "cd frontend && npm run dev",
+    "server": "cd backend && node server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

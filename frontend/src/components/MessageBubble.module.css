@@ -1,0 +1,167 @@
+.wrapper {
+  display: flex;
+  gap: 12px;
+  animation: fadeUp 250ms ease forwards;
+  margin-bottom: 16px;
+}
+
+.wrapperUser {
+  flex-direction: row-reverse;
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+}
+
+.avatarUser {
+  background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue));
+  border: none;
+  font-size: 0.85rem;
+  color: #fff;
+}
+
+.bubble {
+  max-width: 75%;
+  padding: 14px 18px;
+  border-radius: var(--radius-lg);
+  line-height: 1.6;
+  font-size: 0.925rem;
+  position: relative;
+}
+
+.bubbleAi {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-top-left-radius: 4px;
+  color: var(--text-primary);
+}
+
+.bubbleUser {
+  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+  border-top-right-radius: 4px;
+  color: #ffffff;
+}
+
+.bubbleError {
+  background: rgba(231, 76, 60, 0.1);
+  border: 1px solid rgba(231, 76, 60, 0.3);
+  border-top-left-radius: 4px;
+}
+
+.content p {
+  margin-bottom: 8px;
+}
+
+.content p:last-child {
+  margin-bottom: 0;
+}
+
+.content strong {
+  color: var(--accent-orange);
+  font-weight: 600;
+}
+
+.bubbleUser .content strong {
+  color: #fde68a;
+}
+
+.content code {
+  font-family: var(--font-code);
+  font-size: 0.85em;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.content ul,
+.content ol {
+  padding-left: 20px;
+  margin-bottom: 8px;
+}
+
+.content li {
+  margin-bottom: 4px;
+}
+
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0;
+  font-size: 0.875rem;
+}
+
+.content th,
+.content td {
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.content th {
+  background: rgba(255, 255, 255, 0.06);
+  font-weight: 600;
+}
+
+.content h1,
+.content h2,
+.content h3,
+.content h4 {
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.content h3 {
+  font-size: 1rem;
+}
+
+.content hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 12px 0;
+}
+
+.timestamp {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+  text-align: right;
+}
+
+.bubbleUser .timestamp {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .bubble {
+    max-width: 88%;
+    padding: 12px 14px;
+    font-size: 0.875rem;
+  }
+
+  .avatar {
+    width: 30px;
+    height: 30px;
+    font-size: 0.9rem;
+  }
+}
